@@ -1,16 +1,14 @@
-## Hi there 👋
+# Ajin • SOC → Ethical Hacking
 
-<!--
-**MrHacknSlash/MrHacknSlash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/Mr.HacknSlash.png)](https://tryhackme.com/p/Mr.HacknSlash)
 
-Here are some ideas to get you started:
+**Now learning:** SOC analyst fundamentals → web app hacking  
+**Roadmap:** Blue first, then Red (PortSwigger + Burp)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## SOC Notes
+- [Brute-force pattern (4625→4624)](#)
+- [Phishing header triage](#)
+
+## Red Write-ups
+- [SQLi login bypass](#)
+- [Reflected XSS](#)
